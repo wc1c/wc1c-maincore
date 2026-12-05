@@ -10,13 +10,25 @@ foreach($admins->getSections() as $tab_key => $tab_name)
 {
 	$tab_key = esc_attr($tab_key);
 
-	if(!isset($tab_name['visible']) && $tab_name['title'] !== true)
+	if(empty($tab_name['visible']))
 	{
 		continue;
 	}
 
 	$class = $admins->getCurrentSection() === $tab_key ? ' class="current"' : '';
-	$sold_url = esc_url(add_query_arg('do_about', $tab_key));
+
+	$sold_url = esc_url
+	(
+		add_query_arg
+		(
+			[
+				'page' => 'wc1c',
+				'section' => 'about',
+				$admins->getSectionKey() => $tab_key,
+			],
+			admin_url('admin.php')
+		)
+	);
 
 	$views[$tab_key] = sprintf
 	(
