@@ -119,7 +119,6 @@ final class Admin
 	 */
 	public function redirectReferral(): void
 	{
-		// Nonce не требуется, это только навигационный параметр.
 		// phpcs:ignore WordPress.Security.NonceVerification.Recommended
 		if(!isset($_GET['page'], $_GET['section'], $_GET['do_about'], $_GET['ref']))
 		{
