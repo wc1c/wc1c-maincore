@@ -6,6 +6,7 @@ defined('ABSPATH') || exit;
 
 use Digiom\Wotices\Interfaces\ManagerInterface;
 use Digiom\Wotices\Manager;
+use Wc1c\Main\Admin\About;
 use Wc1c\Main\Admin\Configurations;
 use Wc1c\Main\Admin\Extensions;
 use Wc1c\Main\Admin\Settings;
@@ -48,6 +49,9 @@ final class Admin
 
 		add_action('admin_menu', [$this, 'addMenu'], 30);
         add_action('admin_enqueue_scripts', [$this, 'initGlobalStyles']);
+
+		// Internal referral link must redirect before any admin output.
+		add_action('admin_init', [$this, 'redirectReferral'], 1);
 
 		if(isset($_GET['page']) && 'wc1c' === sanitize_key(wp_unslash($_GET['page'])) && wc1c()->context()->isAdmin())
 		{
@@ -109,6 +113,44 @@ final class Admin
 	}
 
 	/**
+	 * Redirect to the provider referral URL from the internal link
+	 *
+	 * @return void
+	 */
+	public function redirectReferral(): void
+	{
+		// phpcs:ignore WordPress.Security.NonceVerification.Recommended
+		if(!isset($_GET['page'], $_GET['section'], $_GET['do_about'], $_GET['ref']))
+		{
+			return;
+		}
+
+		if('wc1c' !== sanitize_key(wp_unslash($_GET['page']))
+			|| 'about' !== sanitize_key(wp_unslash($_GET['section']))
+			|| 'hostings' !== sanitize_key(wp_unslash($_GET['do_about']))
+			|| '1' !== (string) sanitize_key(wp_unslash($_GET['ref']))
+		)
+		{
+			return;
+		}
+
+		$url = wp_parse_url(\Wc1c\Main\Admin\About\Config::getNetangelsReferralUrl());
+
+		add_filter('allowed_redirect_hosts', function($hosts) use ($url)
+		{
+			if(!empty($url['host']))
+			{
+				$hosts[] = $url['host'];
+			}
+
+			return array_unique($hosts);
+		});
+
+		wp_safe_redirect(\Wc1c\Main\Admin\About\Config::getNetangelsReferralUrl(), 302);
+		exit;
+	}
+
+	/**
 	 * Initialization
 	 *
 	 * @return void
@@ -152,6 +194,13 @@ final class Admin
 			];
 		}
 
+        $default_sections['about'] =
+        [
+            'title' => __('About plugin', 'wc1c-maincore'),
+            'visible' => true,
+            'callback' => [About::class, 'instance']
+        ];
+
 		$this->initSections($default_sections);
 		$this->setCurrentSection('configurations');
 
@@ -166,12 +215,17 @@ final class Admin
 	 */
 	public function initStyles(): void
 	{
+		$css_file = wc1c()->environment()->get('plugin_directory_path') . 'assets/css/main.min.css';
+		$css_version = file_exists($css_file)
+			? wc1c()->environment()->get('wc1c_version') . '.' . filemtime($css_file)
+			: wc1c()->environment()->get('wc1c_version');
+
 		wp_enqueue_style
 		(
 			'wc1c_admin_main',
 			wc1c()->environment()->get('plugin_directory_url') . 'assets/css/main.min.css',
 			[],
-			wc1c()->environment()->get('wc1c_version')
+			$css_version
 		);
 	}
 
@@ -217,12 +271,17 @@ final class Admin
             true
         );
 
+		$js_file = wc1c()->environment()->get('plugin_directory_path') . 'assets/js/admin.js';
+		$js_version = file_exists($js_file)
+			? wc1c()->environment()->get('wc1c_version') . '.' . filemtime($js_file)
+			: wc1c()->environment()->get('wc1c_version');
+
 		wp_enqueue_script
 		(
 			'wc1c_admin_main',
 			wc1c()->environment()->get('plugin_directory_url') . 'assets/js/admin.js',
 			[],
-			wc1c()->environment()->get('wc1c_version'),
+			$js_version,
             true
 		);
 	}
