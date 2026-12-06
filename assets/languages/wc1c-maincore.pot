@@ -6034,7 +6034,7 @@ msgid "The more users, the better quality and the more updates."
 msgstr ""
 
 #: views/about/main.php:31
-msgid "The plugin connects WooCommerce with 1C: CommerceML, OData and other exchange protocols. Products, categories, prices, stock, images and attributes are loaded from 1C using conversion rules configured for a specific setup."
+msgid "Integration between WooCommerce and 1C products (via multiple connections, formats, plugin extensions, and protocols)."
 msgstr ""
 
 #: views/about/services.php:20

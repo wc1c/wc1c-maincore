@@ -28,7 +28,7 @@ $license_url = $args['license_url'] ?? Config::getSectionUrl('license');
 		</div>
 
 		<p class="wc1c-hero-description">
-			<?php esc_html_e('The plugin connects WooCommerce with 1C: CommerceML, OData and other exchange protocols. Products, categories, prices, stock, images and attributes are loaded from 1C using conversion rules configured for a specific setup.', 'wc1c-maincore'); ?>
+			<?php esc_html_e('Integration between WooCommerce and 1C products (via multiple connections, formats, plugin extensions, and protocols).', 'wc1c-maincore'); ?>
 		</p>
 	</div>
 

@@ -7501,8 +7501,8 @@ msgid "The more users, the better quality and the more updates."
 msgstr "Чем больше пользователей, тем качественнее и больше обновлений."
 
 #: views/about/main.php:31
-msgid "The plugin connects WooCommerce with 1C: CommerceML, OData and other exchange protocols. Products, categories, prices, stock, images and attributes are loaded from 1C using conversion rules configured for a specific setup."
-msgstr "Плагин связывает WooCommerce с 1С: CommerceML, OData и другие протоколы обмена. Товары, категории, цены, остатки, изображения и атрибуты загружаются из 1С по правилам преобразования, настраиваемым под конкретную конфигурацию."
+msgid "Integration between WooCommerce and 1C products (via multiple connections, formats, plugin extensions, and protocols)."
+msgstr "Интеграция между WooCommerce и продуктами 1С (через несколько подключений, форматы, расширения плагина и протоколы)."
 
 #: views/about/services.php:20
 msgid "The project is complex and aimed at commercial use. It grows thanks to active users of the service plugin: their votes and requests determine what comes next, and they themselves get more useful capabilities and more frequent updates. The services are constantly improved and refined."
