@@ -113,8 +113,12 @@ final class Orders
 		if($time)
 		{
 			$content .= '<span class="na">' . __('Activity:', 'wc1c-maincore') . ' ';
-            /* translators: human-readable time difference */
-			$content .= sprintf(_x('%s ago.', '%s = human-readable time difference', 'wc1c-maincore'), human_time_diff($time, current_time('timestamp', true)));
+			$content .= sprintf
+			(
+				/* translators: %s: human-readable time difference, for example "2 hours" */
+				_x('%s ago.', '%s = human-readable time difference', 'wc1c-maincore'),
+				human_time_diff($time, current_time('timestamp', true))
+			);
 			$content .= '</span><br/>';
 		}
 

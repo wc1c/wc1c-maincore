@@ -179,8 +179,12 @@ class MainUpdate
 
 		if($configuration->getDateActivity())
 		{
-            /* translators: human-readable time difference */
-            $body .= sprintf(_x(' (%s ago).', '%s = human-readable time difference', 'wc1c-maincore'), human_time_diff($configuration->getDateActivity()->getOffsetTimestamp(), current_time('timestamp')));
+			$body .= sprintf
+			(
+				/* translators: %s: human-readable time difference, for example "2 hours" */
+				_x(' (%s ago).', '%s = human-readable time difference', 'wc1c-maincore'),
+				human_time_diff($configuration->getDateActivity()->getOffsetTimestamp(), current_time('timestamp'))
+			);
 		}
 
 		$body .= '</div></li>';
@@ -190,8 +194,12 @@ class MainUpdate
 
 		if($configuration->getDateCreate())
 		{
-            /* translators: human-readable time difference */
-			$body .= sprintf(_x(' (%s ago).', '%s = human-readable time difference', 'wc1c-maincore'), human_time_diff($configuration->getDateCreate()->getOffsetTimestamp(), current_time('timestamp')));
+			$body .= sprintf
+			(
+				/* translators: %s: human-readable time difference, for example "2 hours" */
+				_x(' (%s ago).', '%s = human-readable time difference', 'wc1c-maincore'),
+				human_time_diff($configuration->getDateCreate()->getOffsetTimestamp(), current_time('timestamp'))
+			);
 		}
 
 		$body .= '</div></li>';
@@ -200,8 +208,12 @@ class MainUpdate
 
 		if($configuration->getDateModify())
 		{
-            /* translators: human-readable time difference */
-			$body .= sprintf(_x(' (%s ago).', '%s = human-readable time difference', 'wc1c-maincore'), human_time_diff($configuration->getDateModify()->getOffsetTimestamp(), current_time('timestamp')));
+			$body .= sprintf
+			(
+				/* translators: %s: human-readable time difference, for example "2 hours" */
+				_x(' (%s ago).', '%s = human-readable time difference', 'wc1c-maincore'),
+				human_time_diff($configuration->getDateModify()->getOffsetTimestamp(), current_time('timestamp'))
+			);
 		}
 
 		$body .= '</div></li>';
