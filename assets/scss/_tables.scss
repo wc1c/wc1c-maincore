@@ -36,6 +36,18 @@
       padding: 10px 0;
     }
 
+    @media (max-width: 782px)
+    {
+      input[type=text],
+      input[type=password],
+      select,
+      textarea
+      {
+        min-width: 0;
+        max-width: 100%;
+      }
+    }
+
     tr
     {
     }
