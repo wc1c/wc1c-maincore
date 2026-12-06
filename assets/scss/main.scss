@@ -49,3 +49,8 @@
 *** Wizards
  */
 @import "wizards";
+
+/**
+ *** Cascade guard: protect plugin layout from third-party admin CSS
+  */
+@import "cascade_guard";
