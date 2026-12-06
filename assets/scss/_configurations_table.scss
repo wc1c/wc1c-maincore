@@ -9,10 +9,14 @@
         display: flex;
         flex-wrap: wrap;
         align-items: center;
-        gap: 8px;
         height: auto;
         padding: 0;
         margin: 6px 0 8px !important;
+
+        .bulkactions:not(:has(select))
+        {
+          display: none;
+        }
 
         .subsubsub
         {
