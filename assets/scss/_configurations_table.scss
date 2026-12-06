@@ -6,10 +6,31 @@
     {
       &.top
       {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
         height: auto;
         padding: 0;
-        margin-bottom: .5rem !important;
-        margin-top: .5rem !important;
+        margin: 6px 0 8px !important;
+
+        .subsubsub
+        {
+          margin: 0;
+          line-height: 32px;
+        }
+
+        .search-box
+        {
+          float: none;
+          margin: 0 0 0 auto;
+          padding: 0;
+        }
+
+        br.clear
+        {
+          display: none;
+        }
 
         .tablenav-pages
         {
@@ -19,16 +40,11 @@
       }
     }
 
-    .search-box
-    {
-      margin: 5px 0;
-    }
-
     .subsubsub
     {
       margin: 0;
       font-size: 15px;
-      line-height: 28px;
+      line-height: 32px;
 
       a
       {
