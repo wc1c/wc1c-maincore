@@ -92,7 +92,7 @@ msgid "Activity:"
 msgstr ""
 
 #. translators: human-readable time difference
-#: src/Admin/Columns/WooCommerce/Orders.php:117
+#: src/Admin/Columns/WooCommerce/Orders.php:119
 #: src/Admin/Columns/WooCommerce/Products.php:87
 #: src/Admin/Columns/WordPress/MediaLibrary.php:87
 #, php-format
@@ -421,9 +421,9 @@ msgid "Date active:"
 msgstr ""
 
 #. translators: human-readable time difference
-#: src/Admin/Configurations/MainUpdate.php:183
-#: src/Admin/Configurations/MainUpdate.php:194
-#: src/Admin/Configurations/MainUpdate.php:204
+#: src/Admin/Configurations/MainUpdate.php:185
+#: src/Admin/Configurations/MainUpdate.php:200
+#: src/Admin/Configurations/MainUpdate.php:214
 #, php-format
 msgctxt "%s = human-readable time difference"
 msgid " (%s ago)."
@@ -5757,4 +5757,458 @@ msgstr ""
 
 #: views/configurations/empty.php:41
 msgid "Create configuration"
+msgstr ""
+
+#: views/about/services.php:52
+msgid "A comparison between the installed and the new version before updating. You decide whether to update now or wait."
+msgstr ""
+
+#: src/Admin.php:200
+msgid "About plugin"
+msgstr ""
+
+#: views/configurations/create_form.php:35
+msgid "Additional schemes are available in extensions on the official website."
+msgstr ""
+
+#: views/about/services.php:99
+msgid "After installation activate the plugin on the standard WordPress screen."
+msgstr ""
+
+#: views/about/services.php:78
+msgid "An active license code is enough. The required data will be collected automatically."
+msgstr ""
+
+#: views/about/main.php:78
+msgid "Become a contributor"
+msgstr ""
+
+#: views/about/services.php:63
+msgid "Before publication a specialist processes it, adds details and issues a verdict."
+msgstr ""
+
+#: views/about/services.php:51
+msgid "Change service"
+msgstr ""
+
+#: views/about/services.php:36
+msgid "Code support"
+msgstr ""
+
+#: views/about/services.php:66
+msgid "Compatibility guarantee"
+msgstr ""
+
+#: views/about/services.php:76
+msgid "Convenience when contacting support"
+msgstr ""
+
+#: views/about/hostings.php:71
+msgid "Copy"
+msgstr ""
+
+#: views/about/hostings.php:71
+msgid "Copy promo code"
+msgstr ""
+
+#. %s: link to the license tab
+#: views/about/main.php:49
+msgid "Development and maintenance take time: compatibility checks with new WordPress and WooCommerce versions, bug triage, fixes and testing of exchange schemas. %1$s does not cover these costs — the project is sustained by service payments, hosting through partner links and contributor fixes."
+msgstr ""
+
+#: views/about/license.php:15
+msgid "Development and maintenance take time: compatibility checks with WordPress and WooCommerce, bug triage and testing of exchange schemas. The license does not cover these costs — they are carried by the people who run the project."
+msgstr ""
+
+#. %s: link to the license tab
+#: views/about/main.php:40
+msgid "Distributed under %1$s with no restrictions: install it on any number of sites, including commercial ones. You do not need to pay to use the plugin — not a single core feature is disabled until payment. No license hassle or registration — download it and start using it."
+msgstr ""
+
+#: views/about/license.php:19
+msgid "Do not trust free software? Services provide updates, extensions and support — paid, but predictable. Need services — install the service plugin. The core license does not change because of this."
+msgstr ""
+
+#: views/about/services.php:103
+msgid "Download plugin archive"
+msgstr ""
+
+#: views/about/services.php:97
+msgid "Download the service plugin archive using the button below."
+msgstr ""
+
+#: views/about/services.php:110
+msgid "Drop the ZIP here"
+msgstr ""
+
+#: views/about/services.php:53
+msgid "Each change also comes with an extended description and additional related information, which is available too."
+msgstr ""
+
+#: views/configurations/create_form.php:37
+msgid "Each exchange scheme has a unique algorithm of operation and purpose. You need to choose only the scheme you need."
+msgstr ""
+
+#: views/about/license.php:27
+msgid "English"
+msgstr ""
+
+#: views/configurations/create_form.php:25
+msgid "Enter a name for the new configuration, select a scheme, and click the create configuration button."
+msgstr ""
+
+#: views/about/services.php:68
+msgid "Everything is fixed and tested in advance before the versions are released."
+msgstr ""
+
+#: views/about/services.php:46
+msgid "Extensions in one click"
+msgstr ""
+
+#: views/about/services.php:43
+msgid "For service users updates are released as they become ready and do not depend on the official WordPress servers."
+msgstr ""
+
+#: views/about/main.php:63
+msgid "For those who take part in the life of the project, not just use the plugin: propose ideas, report problems and vote for changes. Need services and stability — install the official service plugin."
+msgstr ""
+
+#: views/about/services.php:48
+msgid "Free extensions install right away. Paid extensions require activation."
+msgstr ""
+
+#: views/about/services.php:41
+msgid "Frequent updates outside WP.org"
+msgstr ""
+
+#: views/about/hostings.php:121
+msgid "Go and apply"
+msgstr ""
+
+#: views/about/services.php:121 views/about/services.php:128
+msgid "Go to plugins"
+msgstr ""
+
+#: views/about/main.php:26 views/about/main.php:41
+msgid "GPLv3+"
+msgstr ""
+
+#: views/about/hostings-tabs.php:14
+msgid "Hosting"
+msgstr ""
+
+#: src/Admin/About.php:64
+msgid "Hostings"
+msgstr ""
+
+#: views/about/services.php:82
+msgid "If necessary you can send event logs directly to the team to improve the plugin and find errors."
+msgstr ""
+
+#: views/about/services.php:42
+msgid "In the official repository updates are released when WordPress versions are updated."
+msgstr ""
+
+#: views/about/services.php:47
+msgid "Install and update official extensions in one click. No archive juggling."
+msgstr ""
+
+#: views/about/services.php:115
+msgid "Install Now"
+msgstr ""
+
+#: views/about/hostings.php:134
+msgid "Learn more"
+msgstr ""
+
+#: src/Admin/About.php:71 views/about/main.php:50
+msgid "License"
+msgstr ""
+
+#: views/about/license.php:26
+msgid "License language"
+msgstr ""
+
+#: src/Admin/About/HostingsRegistry.php:25
+msgid "NetAngels"
+msgstr ""
+
+#: views/about/services.php:67
+msgid "New WordPress and WooCommerce — compatibility patches are released with priority."
+msgstr ""
+
+#: views/about/main.php:79
+msgid "No money is an option too."
+msgstr ""
+
+#: views/about/services.php:111
+msgid "or click to choose a file"
+msgstr ""
+
+#: src/Admin/About.php:50 views/about/hostings-tabs.php:15
+msgid "Overview"
+msgstr ""
+
+#: src/Admin/About/HostingsRegistry.php:56
+msgid "PHP, MySQL, Nginx и Apache в стандартной поставке."
+msgstr ""
+
+#: views/about/main.php:60
+msgid "primary source"
+msgstr ""
+
+#: views/about/hostings.php:68
+msgid "Promo code"
+msgstr ""
+
+#: views/about/services.php:61
+msgid "Proposing changes"
+msgstr ""
+
+#: src/Admin/About/HostingsRegistry.php:57
+msgid "Python, Node.js и Ruby для своих задач."
+msgstr ""
+
+#: views/about/main.php:70
+msgid "Recommended hosting"
+msgstr ""
+
+#: views/about/license.php:18
+msgid "Reliability for money"
+msgstr ""
+
+#: views/about/services.php:98
+msgid "Select this file in the upload form and press Install Now."
+msgstr ""
+
+#: views/about/services.php:81
+msgid "Sending event logs"
+msgstr ""
+
+#: views/about/services.php:92
+msgid "Service plugin installation"
+msgstr ""
+
+#: src/Admin/About.php:57 views/about/main.php:62
+msgid "Services"
+msgstr ""
+
+#: views/configurations/create_form.php:39
+msgid "Site:"
+msgstr ""
+
+#: src/Admin/About/HostingsRegistry.php:60
+msgid "SSL Let’s Encrypt с автоматическим продлением."
+msgstr ""
+
+#: views/about/services.php:71
+msgid "Support availability"
+msgstr ""
+
+#: views/about/services.php:62
+msgid "The ability to propose changes that are published in the change service and then implemented by voting."
+msgstr ""
+
+#: views/about/services.php:57
+msgid "The ability to vote for other people ideas in the change service."
+msgstr ""
+
+#: views/about/services.php:37
+msgid "The code needs support and updates several times a month. Within the services a monthly audit and compatibility update takes place."
+msgstr ""
+
+#: views/about/license.php:34
+msgid "The license.txt file was not found in the plugin directory."
+msgstr ""
+
+#: views/about/services.php:83
+msgid "The logs contain no confidential information and sending them is optional."
+msgstr ""
+
+#: views/about/services.php:58
+msgid "The more license codes, the higher the weight of your vote and the faster fixes land in new releases."
+msgstr ""
+
+#: views/about/services.php:38
+msgid "The more users, the better quality and the more updates."
+msgstr ""
+
+#: views/about/main.php:31
+msgid "The plugin connects WooCommerce with 1C: CommerceML, OData and other exchange protocols. Products, categories, prices, stock, images and attributes are loaded from 1C using conversion rules configured for a specific setup."
+msgstr ""
+
+#: views/about/services.php:20
+msgid "The project is complex and aimed at commercial use. It grows thanks to active users of the service plugin: their votes and requests determine what comes next, and they themselves get more useful capabilities and more frequent updates. The services are constantly improved and refined."
+msgstr ""
+
+#: views/about/hostings-intro.php:11
+msgid "The promo code lowers your price, the partner fee goes into plugin development. You lose nothing — you help for free."
+msgstr ""
+
+#: views/about/services.php:73
+msgid "The response and its quality are not guaranteed. For a quality answer additional hourly paid services are used."
+msgstr ""
+
+#: views/about/services.php:118
+msgid "The service plugin is already installed but not active. Activate it on the WordPress plugins page to get the services."
+msgstr ""
+
+#: views/about/services.php:125
+msgid "The service plugin is installed and active — the services are available from its interface."
+msgstr ""
+
+#: views/about/license.php:14
+msgid "The WC1C core is distributed under GPLv3+: you may study, modify and install it on any number of sites, including commercial ones. You do not need to pay to use the plugin — not a single core feature is disabled until payment."
+msgstr ""
+
+#: views/about/hostings-intro.php:6
+msgid "There are no hosting providers of our own and no partner schemes with a markup here. We simply looked at the market and chose verified options at a regular price — no overpaying and no pushing. They are inexpensive, work with the plugin and do not let you down: we keep our own sites on them and therefore recommend them to you."
+msgstr ""
+
+#: views/about/services.php:72
+msgid "There is no free full personal support. Within the services technical capabilities for support are provided."
+msgstr ""
+
+#: views/about/hostings-intro.php:7
+msgid "This is mass hosting — it suits most sites with 1C exchanges. If you have the funds and your own admin, you can take a professional server: more power and control, but you will have to maintain it yourself."
+msgstr ""
+
+#: views/about/hostings-intro.php:10
+msgid "Verified by us — good for you"
+msgstr ""
+
+#: views/about/main.php:73
+msgid "View hosting"
+msgstr ""
+
+#: views/about/services.php:56
+msgid "Voting for changes"
+msgstr ""
+
+#: views/about/services.php:19
+msgid "WC1C services are for those who take part in the life of the project, not just drain every last drop out of the plugin. Without active users of the service plugin the fate of the project will be bleak and it will simply die off. More users: more capabilities, more updates."
+msgstr ""
+
+#: views/about/main.php:71
+msgid "We do not run our own hosting: we looked at the market and picked verified options with promo codes. It is cheaper for you than choosing on your own, and the commission goes into plugin development."
+msgstr ""
+
+#: views/about/main.php:65
+msgid "What is included and how to install"
+msgstr ""
+
+#: views/about/services.php:28
+msgid "What the services give you"
+msgstr ""
+
+#: views/about/services.php:77
+msgid "When contacting official support you do not have to provide any data for analysis."
+msgstr ""
+
+#: views/about/main.php:80
+msgid "You are professionals — you will find the right places yourselves: programmers will find the repositories, translators — where to translate, the rest — where to fix the documentation or send a patch. There is no separate instruction here and there hardly will be."
+msgstr ""
+
+#: src/Admin/About/HostingsRegistry.php:58
+msgid "Автоустановка WordPress, Bitrix, Joomla и Drupal."
+msgstr ""
+
+#: src/Admin/About/HostingsRegistry.php:48
+msgid "Более 35 000 клиентов доверяют размещение сайтов."
+msgstr ""
+
+#: src/Admin/About/HostingsRegistry.php:26
+msgid "Виртуальный хостинг российского провайдера NetAngels: дата-центры уровня Tier III в Екатеринбурге, почасовая оплата, бесплатный перенос сайтов."
+msgstr ""
+
+#: src/Admin/About/HostingsRegistry.php:47
+msgid "Данные клиентов размещаются в России."
+msgstr ""
+
+#: src/Admin/About/HostingsRegistry.php:37
+msgid "Для юридических лиц есть закрывающие документы, а при переезде сайт переносят бесплатно."
+msgstr ""
+
+#: src/Admin/About/HostingsRegistry.php:67
+msgid "Ежедневное автоматическое копирование сайтов."
+msgstr ""
+
+#: src/Admin/About/HostingsRegistry.php:64
+msgid "Копии и поддержка"
+msgstr ""
+
+#: src/Admin/About/HostingsRegistry.php:68
+msgid "Копии хранятся в отдельном дата-центре."
+msgstr ""
+
+#: src/Admin/About/HostingsRegistry.php:59
+msgid "Неограниченное количество баз данных MySQL."
+msgstr ""
+
+#: src/Admin/About/HostingsRegistry.php:42
+msgid "О провайдере"
+msgstr ""
+
+#: src/Admin/About/HostingsRegistry.php:45
+msgid "ООО «Интернет-Про», работает с 2003 года."
+msgstr ""
+
+#: src/Admin/About/HostingsRegistry.php:77
+msgid "Перейти к тарифам"
+msgstr ""
+
+#: src/Admin/About/HostingsRegistry.php:36
+msgid "По цене выгоднее рынка, тарифы можно увеличивать на лету без переезда, есть встроенная защита от DDoS-атак, удобная панель управления и весь необходимый софт, который обновляется вовремя. Вместе это даёт спокойную и предсказуемую работу сайта."
+msgstr ""
+
+#: src/Admin/About/HostingsRegistry.php:71
+msgid "Поддержка работает круглосуточно."
+msgstr ""
+
+#: src/Admin/About/HostingsRegistry.php:49
+msgid "Сайт можно передать на другой аккаунт в два клика."
+msgstr ""
+
+#: src/Admin/About/HostingsRegistry.php:69
+msgid "Сайты изолированы друг от друга, антивирус включён."
+msgstr ""
+
+#: src/Admin/About/HostingsRegistry.php:75
+msgid "Сведения проверены по netangels.ru в декабре 2026. Актуальные тарифы и условия — на сайте провайдера."
+msgstr ""
+
+#: src/Admin/About/HostingsRegistry.php:46
+msgid "Собственные дата-центры уровня Tier III в Екатеринбурге."
+msgstr ""
+
+#: src/Admin/About/HostingsRegistry.php:70
+msgid "Специалисты помогают с настройкой и оптимизацией."
+msgstr ""
+
+#: src/Admin/About/HostingsRegistry.php:53
+msgid "Технологии"
+msgstr ""
+
+#: src/Admin/About/HostingsRegistry.php:29
+msgid "год основания"
+msgstr ""
+
+#: src/Admin/About/HostingsRegistry.php:30
+msgid "дата-центры, Екатеринбург"
+msgstr ""
+
+#: src/Admin/About/HostingsRegistry.php:32
+msgid "размещение данных"
+msgstr ""
+
+#: src/Admin/About/HostingsRegistry.php:31
+msgid "техподдержка"
+msgstr ""
+
+#: src/Admin.php:294
+msgid "Copied"
+msgstr ""
+
+#: src/Admin.php:295
+msgid "Failed to copy"
 msgstr ""

@@ -284,6 +284,17 @@ final class Admin
 			$js_version,
             true
 		);
+
+		// User-facing messages used by admin.js; translation lives in the plugin catalog.
+		wp_localize_script
+		(
+			'wc1c_admin_main',
+			'wc1cAdminL10n',
+			[
+				'copied'     => __('Copied', 'wc1c-maincore'),
+				'copyFailed' => __('Failed to copy', 'wc1c-maincore')
+			]
+		);
 	}
 
 	/**

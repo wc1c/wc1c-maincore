@@ -1,5 +1,13 @@
+/**
+ * Admin scripts for WC1C Maincore.
+ *
+ * Sets up the table of contents, Bootstrap popovers, the ZIP upload dropzone
+ * and the promo code copy button. User-facing copy feedback is translated in
+ * PHP and passed to this script through wc1cAdminL10n.
+ */
 function wc1cAdminInit()
 {
+    // Sticky table of contents for the plugin help and About screens.
     if(document.querySelector(".wc1c-toc"))
     {
         tocbot.init({
@@ -18,9 +26,11 @@ function wc1cAdminInit()
         });
     }
 
+    // Bootstrap popovers declared with data-bs-toggle in the plugin views.
     const wc1cPopoverTriggerList = document.querySelectorAll('[data-bs-toggle="popover"]')
     const wc1cPopoverList = [...wc1cPopoverTriggerList].map(wc1cPopoverTriggerEl => new bootstrap.Popover(wc1cPopoverTriggerEl))
 
+    // Show the chosen ZIP file name and allow dropping a file onto the form.
     document.querySelectorAll('[data-wc1c-upload]').forEach(function(form)
     {
         const input = form.querySelector('input[type="file"]');
@@ -86,6 +96,8 @@ function wc1cAdminInit()
         });
     });
 
+    // Copy a promo code. execCommand covers older admin browsers; the
+    // asynchronous Clipboard API is used when execCommand is unavailable.
     document.querySelectorAll('.wc1c-hosting-coupon-copy').forEach(function(button)
     {
         button.addEventListener('click', function()
@@ -134,6 +146,12 @@ function wc1cAdminInit()
     });
 }
 
+/**
+ * Show copy result and restore the original button state afterwards.
+ *
+ * @param {Element} button Copy button.
+ * @param {boolean} success Whether the promo code was copied.
+ */
 function wc1cCopyFeedback(button, success)
 {
     const icon = button.querySelector('.dashicons');
@@ -159,7 +177,7 @@ function wc1cCopyFeedback(button, success)
         icon.className = success ? 'dashicons dashicons-yes-alt' : 'dashicons dashicons-warning';
     }
 
-    const message = success ? 'Скопировано' : 'Не удалось скопировать';
+    const message = success ? wc1cAdminL10n.copied : wc1cAdminL10n.copyFailed;
 
     if(text)
     {
@@ -168,6 +186,7 @@ function wc1cCopyFeedback(button, success)
     button.setAttribute('aria-label', message);
     button.setAttribute('title', message);
 
+    // Keep the result visible briefly, then restore labels and icon.
     window.setTimeout(function()
     {
         button.classList.remove('wc1c-hosting-coupon-copy--done', 'wc1c-hosting-coupon-copy--error');
