@@ -2,6 +2,9 @@
 {
   .subsubsub
   {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
     font-size: 15px;
     line-height: 32px;
     margin: 8px 0 12px;
@@ -9,16 +12,24 @@
     li
     {
       margin: 0;
-    }
+      font-size: 0;
 
-    li + li
-    {
-      margin-left: 8px;
-    }
+      a
+      {
+        padding: 0 3px;
+        font-size: 15px;
+        vertical-align: middle;
+      }
 
-    a
-    {
-      padding: 0 3px;
+      & + li::before
+      {
+        content: "|";
+        margin: 0 6px;
+        color: #a7aaad;
+        font-size: 15px;
+        font-weight: 400;
+        vertical-align: middle;
+      }
     }
   }
 
