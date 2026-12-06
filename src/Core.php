@@ -466,9 +466,16 @@ final class Core extends CoreAbstract
 			$locale = apply_filters('plugin_locale', $locale, 'wc1c-maincore'); // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound
 		}
 
-		$loaded = load_textdomain('wc1c-maincore', WP_LANG_DIR . '/plugins/wc1c-maincore-' . $locale . '.mo');
-		if (!$loaded) {
-			load_textdomain('wc1c-maincore', wc1c()->environment()->get('plugin_directory_path') . 'assets/languages/wc1c-maincore-' . $locale . '.mo');
+		$global = WP_LANG_DIR . '/plugins/wc1c-maincore-' . $locale . '.mo';
+		$bundled = wc1c()->environment()->get('plugin_directory_path') . 'assets/languages/wc1c-maincore-' . $locale . '.mo';
+
+		if(is_readable($bundled))
+		{
+			load_textdomain('wc1c-maincore', $bundled);
+		}
+		elseif(is_readable($global))
+		{
+			load_textdomain('wc1c-maincore', $global);
 		}
 
 		wc1c()->log()->debug(__('Localization loaded.', 'wc1c-maincore'), ['locale' => $locale]);
