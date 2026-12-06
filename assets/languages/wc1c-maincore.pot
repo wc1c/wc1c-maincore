@@ -5352,28 +5352,27 @@ msgstr ""
 msgid "Back to all configurations"
 msgstr ""
 
-#: views/configurations/create_form.php:25
-msgid ""
-"Enter a name for the new configuration, select a scheme, and click the "
-"create configuration button."
-msgstr ""
-
-#: views/configurations/create_form.php:29
-msgid "Create configuration"
-msgstr ""
-
 #: views/configurations/create_form.php:35
-msgid "Additional schemes are available in extensions on the official website."
-msgstr ""
-
-#: views/configurations/create_form.php:37
-msgid ""
-"Each exchange scheme has a unique algorithm of operation and purpose. You "
-"need to choose only the scheme you need."
+msgid "Enter a name for the configuration"
 msgstr ""
 
 #: views/configurations/create_form.php:39
-msgid "Site:"
+msgid "Choose a configuration scheme"
+msgstr ""
+
+#: views/configurations/create_form.php:44
+msgid "Create configuration"
+msgstr ""
+
+#: views/configurations/create_form.php:23
+msgid "Can’t find the right scheme?"
+msgstr ""
+
+#: views/configurations/create_form.php:26
+msgid ""
+"The list above shows the installed exchange schemes. If none of them fits, "
+"additional schemes are available in extensions on the official site: each "
+"has its own algorithm and purpose."
 msgstr ""
 
 #: views/configurations/delete.php:18
@@ -5411,7 +5410,7 @@ msgstr ""
 msgid "Configurations by query is not found, query:"
 msgstr ""
 
-#: views/configurations/empty.php:29
+#: views/configurations/empty.php:12
 msgid "Configurations not found"
 msgstr ""
 
@@ -5718,4 +5717,44 @@ msgstr ""
 
 #. Author URI of the plugin/theme
 msgid "https://wc1c.info"
+msgstr ""
+
+#: views/configurations/empty.php:14
+msgid ""
+"To start exchanging, at least one configuration is needed: it defines the "
+"data set and connection settings. The 1C connection can be direct or "
+"indirect."
+msgstr ""
+
+#: views/configurations/empty.php:20
+msgid "Go to configuration creation"
+msgstr ""
+
+#: views/configurations/empty.php:21
+msgid "The new configuration page opens from the button below."
+msgstr ""
+
+#: views/configurations/empty.php:27
+msgid "Enter a name and choose a scheme"
+msgstr ""
+
+#: views/configurations/empty.php:28
+msgid ""
+"The scheme defines the exchange scenario: which data is transferred and by "
+"which rules."
+msgstr ""
+
+#: views/configurations/empty.php:34
+msgid "Set up the configuration"
+msgstr ""
+
+#: views/configurations/empty.php:35
+msgid ""
+"Usually the scheme is configured on the site. On the 1C side, the setup can "
+"be done on your own, passed to the 1C developer with the instructions, or "
+"skipped if not required."
+msgstr ""
+
+#: views/configurations/empty.php:41
+msgid "Create configuration"
 msgstr ""

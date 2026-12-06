@@ -5998,33 +5998,31 @@ msgstr "Недопустимое изображение."
 msgid "Back to all configurations"
 msgstr "Вернуться ко всем конфигурациям"
 
-#: views/configurations/create_form.php:25
-msgid ""
-"Enter a name for the new configuration, select a scheme, and click the "
-"create configuration button."
-msgstr ""
-"Введите наименование новой конфигурации, выберите схему и нажмите кнопку "
-"создания конфигурации."
+#: views/configurations/create_form.php:35
+msgid "Enter a name for the configuration"
+msgstr "Укажите наименование конфигурации"
 
-#: views/configurations/create_form.php:29
+#: views/configurations/create_form.php:39
+msgid "Choose a configuration scheme"
+msgstr "Выберите схему конфигурации"
+
+#: views/configurations/create_form.php:44
 msgid "Create configuration"
 msgstr "Создать конфигурацию"
 
-#: views/configurations/create_form.php:35
-msgid "Additional schemes are available in extensions on the official website."
-msgstr "Дополнительные схемы доступны в расширениях на официальном сайте."
+#: views/configurations/create_form.php:23
+msgid "Can’t find the right scheme?"
+msgstr "Не нашли подходящую схему?"
 
-#: views/configurations/create_form.php:37
+#: views/configurations/create_form.php:26
 msgid ""
-"Each exchange scheme has a unique algorithm of operation and purpose. You "
-"need to choose only the scheme you need."
+"The list above shows the installed exchange schemes. If none of them fits, "
+"additional schemes are available in extensions on the official site: each "
+"has its own algorithm and purpose."
 msgstr ""
-"Каждая схема обмена имеет уникальный алгоритм работы и назначение. Вам нужно "
-"выбрать только ту схему, которая вам нужна."
-
-#: views/configurations/create_form.php:39
-msgid "Site:"
-msgstr "Сайт:"
+"В списке выше — установленные схемы обмена. Если ни одна не подходит, "
+"дополнительные схемы доступны в расширениях на официальном сайте: у каждой "
+"свой алгоритм и назначение."
 
 #: views/configurations/delete.php:18
 msgid "ID of the configuration to be deleted:"
@@ -6064,7 +6062,7 @@ msgstr ""
 msgid "Configurations by query is not found, query:"
 msgstr "Конфигурации по запросу не найдены, запрос:"
 
-#: views/configurations/empty.php:29
+#: views/configurations/empty.php:12
 msgid "Configurations not found"
 msgstr "Конфигурации не найдены"
 
@@ -6414,6 +6412,51 @@ msgstr "Команда WC1C"
 #. Author URI of the plugin/theme
 msgid "https://wc1c.info"
 msgstr "https://wc1c.info"
+
+#: views/configurations/empty.php:14
+msgid ""
+"To start exchanging, at least one configuration is needed: it defines the "
+"data set and connection settings. The 1C connection can be direct or "
+"indirect."
+msgstr ""
+"Чтобы начать обмен, нужна хотя бы одна конфигурация: она определяет состав "
+"данных и параметры связи. Связь с 1С может быть прямой или косвенной."
+
+#: views/configurations/empty.php:20
+msgid "Go to configuration creation"
+msgstr "Перейдите к созданию конфигурации"
+
+#: views/configurations/empty.php:21
+msgid "The new configuration page opens from the button below."
+msgstr "Страница новой конфигурации откроется по кнопке ниже."
+
+#: views/configurations/empty.php:27
+msgid "Enter a name and choose a scheme"
+msgstr "Укажите наименование и выберите схему"
+
+#: views/configurations/empty.php:28
+msgid ""
+"The scheme defines the exchange scenario: which data is transferred and by "
+"which rules."
+msgstr "Схема задаёт сценарий обмена: какие данные передаются и по каким правилам."
+
+#: views/configurations/empty.php:34
+msgid "Set up the configuration"
+msgstr "Настройте конфигурацию"
+
+#: views/configurations/empty.php:35
+msgid ""
+"Usually the scheme is configured on the site. On the 1C side, the setup can "
+"be done on your own, passed to the 1C developer with the instructions, or "
+"skipped if not required."
+msgstr ""
+"Обычно схема настраивается на сайте. Настройку на стороне 1С можно выполнить "
+"самостоятельно, передать инструкцию 1С-разработчику или пропустить, если она "
+"не требуется."
+
+#: views/configurations/empty.php:41
+msgid "Create configuration"
+msgstr "Создать конфигурацию"
 
 #~ msgid "Logs"
 #~ msgstr "Журналы"

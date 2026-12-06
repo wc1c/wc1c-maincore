@@ -43,7 +43,7 @@ class CreateForm extends FormAbstract
             'type' => 'text',
             'description' => sprintf
             (
-                    '%s %s<hr>%s',
+                    '%s %s<br>%s',
                     esc_html__('Enter any data up to 255 characters.', 'wc1c-maincore'),
                     esc_html__('The name is used to quickly distinguish between multiple configurations that have been created.', 'wc1c-maincore'),
                     esc_html__('Some examples: 1. Exchange data on products, 2. Exchange data on orders, 3. Update prices and stocks, etc.', 'wc1c-maincore')
@@ -81,7 +81,7 @@ class CreateForm extends FormAbstract
 			'default' => $default_id,
 			'options' => $options,
 			'class' => 'form-check-input',
-			'class_label' => 'form-check-label fs-6 text-success',
+			'class_label' => 'form-check-label',
 		];
 
 		return $fields;
@@ -137,24 +137,25 @@ class CreateForm extends FormAbstract
 
 					<?php foreach ( (array) $data['options'] as $option_key => $option_value ) : ?>
 
-					<div class="mb-3 border border-secondary rounded-2 p-2" style="border: solid;">
+					<div class="wc1c-scheme-option">
 
-                        <div>
-	                        <?php esc_html_e('Identifier:', 'wc1c-maincore'); ?> <b><?php echo esc_attr($option_key); ?></b>
-                            <hr>
-                        </div>
+                        <div class="wc1c-scheme-option-head">
+							<input name="<?php echo esc_attr( $field_key ); ?>" id="<?php echo esc_attr( $option_key ); ?>" <?php disabled( $data['disabled'], true ); ?> class="<?php echo esc_attr( $data['class'] ); ?>" type="radio" value="<?php echo esc_attr($option_key); ?>" <?php checked( (string) $option_key, esc_attr( $this->getFieldData( $key ) ) ); ?> />
 
-						<input name="<?php echo esc_attr( $field_key ); ?>" id="<?php echo esc_attr( $option_key ); ?>" <?php disabled( $data['disabled'], true ); ?> class="<?php echo esc_attr( $data['class'] ); ?>" type="radio" value="<?php echo esc_attr($option_key); ?>" <?php checked( (string) $option_key, esc_attr( $this->getFieldData( $key ) ) ); ?> />
+							<label class="<?php echo esc_attr( $data['class_label'] ); ?>" for="<?php echo esc_attr( $option_key ); ?>">
+								<?php echo wp_kses_post($option_value); ?>
+							</label>
+						</div>
 
-						<label class="<?php echo esc_attr( $data['class_label'] ); ?>" for="<?php echo esc_attr( $option_key ); ?>">
-							<?php echo wp_kses_post($option_value); ?>
-						</label>
-
-						<div>
+						<div class="wc1c-scheme-option-description">
 							<?php
 								$schema = wc1c()->schemas()->get($option_key);
 								echo wp_kses_post($schema->getDescription());
 							?>
+						</div>
+
+						<div class="wc1c-scheme-option-identifier">
+							<?php esc_html_e('Identifier:', 'wc1c-maincore'); ?> <code><?php echo esc_html($option_key); ?></code>
 						</div>
 
 					</div>
