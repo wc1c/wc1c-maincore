@@ -11,8 +11,24 @@ $services_url = Config::getSectionUrl('services');
 <div class="wc1c-about mt-2">
 	<div class="wc1c-box wc1c-license-top">
 		<div class="wc1c-license-terms">
-			<p><?php esc_html_e('The WC1C core is distributed under GPLv3+: you may study, modify and install it on any number of sites, including commercial ones. You do not need to pay to use the plugin — not a single core feature is disabled until payment.', 'wc1c-maincore'); ?></p>
-			<p><?php esc_html_e('Development and maintenance take time: compatibility checks with WordPress and WooCommerce, bug triage and testing of exchange schemas. The license does not cover these costs — they are carried by the people who run the project.', 'wc1c-maincore'); ?></p>
+			<p>
+				<?php
+				printf(
+					/* translators: %s: license name */
+					esc_html__('Distributed under %1$s with no restrictions: install it on any number of sites, including commercial ones. You do not need to pay to use the plugin — not a single core feature is disabled until payment. No license hassle or registration — download it and start using it.', 'wc1c-maincore'),
+					esc_html__('GPLv3+', 'wc1c-maincore')
+				);
+				?>
+			</p>
+			<p>
+				<?php
+				printf(
+					/* translators: %s: license name */
+					esc_html__('Development and maintenance take time: compatibility checks with new WordPress and WooCommerce versions, bug triage, fixes and testing of exchange schemas. %1$s does not cover these costs — the project is sustained by service payments, hosting through partner links and contributor fixes.', 'wc1c-maincore'),
+					esc_html__('License', 'wc1c-maincore')
+				);
+				?>
+			</p>
 		</div>
 		<a class="wc1c-license-side" href="<?php echo esc_url($services_url); ?>">
 			<h3><?php esc_html_e('Reliability for money', 'wc1c-maincore'); ?></h3>
