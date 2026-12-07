@@ -1417,14 +1417,6 @@ msgstr "Классификатор не является экземпляром 
 msgid "An exception was thrown while saving the classifier."
 msgstr "Возникло исключение при сохранении классификатора."
 
-#: src/Schemas/Productscleanercml/Core.php:364
-msgid "Unknown value for attribute \"СодержитТолькоИзменения\"."
-msgstr "Неизвестное значение атрибута \"СодержитТолькоИзменения\"."
-
-#: src/Schemas/Productscleanercml/Core.php:370
-msgid "Catalog attribute \"СодержитТолькоИзменения\" processed."
-msgstr "Обработан атрибут каталога \"СодержитТолькоИзменения\"."
-
 #: src/Schemas/Productscleanercml/Core.php:417
 msgid "Product !instanceof ProductDataContract. Skip processing."
 msgstr "Продукт не является экземпляром ProductDataContract. Обработка пропущена."
@@ -5184,10 +5176,6 @@ msgstr "или нажмите, чтобы выбрать файл"
 msgid "Overview"
 msgstr "Обзор"
 
-#: src/Admin/About/HostingsRegistry.php:56
-msgid "PHP, MySQL, Nginx и Apache в стандартной поставке."
-msgstr ""
-
 #: views/about/main.php:60
 msgid "primary source"
 msgstr "основной источник"
@@ -5199,10 +5187,6 @@ msgstr "Промокод"
 #: views/about/services.php:61
 msgid "Proposing changes"
 msgstr "Предложение изменений"
-
-#: src/Admin/About/HostingsRegistry.php:57
-msgid "Python, Node.js и Ruby для своих задач."
-msgstr ""
 
 #: views/about/main.php:70
 msgid "Recommended hosting"
@@ -5228,10 +5212,6 @@ msgstr "Установка сервисного плагина"
 #: views/about/main.php:62
 msgid "Services"
 msgstr "Сервисы"
-
-#: src/Admin/About/HostingsRegistry.php:60
-msgid "SSL Let’s Encrypt с автоматическим продлением."
-msgstr ""
 
 #: views/about/services.php:71
 msgid "Support availability"
@@ -5339,102 +5319,6 @@ msgstr "При обращении в официальную поддержку �
 msgid "You are professionals — you will find the right places yourselves: programmers will find the repositories, translators — where to translate, the rest — where to fix the documentation or send a patch. There is no separate instruction here and there hardly will be."
 msgstr "Вы профессионалы — нужные места найдёте сами: программисты найдут репозитории, переводчики — где переводить, остальные — где поправить документацию и прислать правку. Отдельной инструкции тут нет и вряд ли будет."
 
-#: src/Admin/About/HostingsRegistry.php:58
-msgid "Автоустановка WordPress, Bitrix, Joomla и Drupal."
-msgstr ""
-
-#: src/Admin/About/HostingsRegistry.php:48
-msgid "Более 35 000 клиентов доверяют размещение сайтов."
-msgstr ""
-
-#: src/Admin/About/HostingsRegistry.php:26
-msgid "Виртуальный хостинг российского провайдера NetAngels: дата-центры уровня Tier III в Екатеринбурге, почасовая оплата, бесплатный перенос сайтов."
-msgstr ""
-
-#: src/Admin/About/HostingsRegistry.php:47
-msgid "Данные клиентов размещаются в России."
-msgstr ""
-
-#: src/Admin/About/HostingsRegistry.php:37
-msgid "Для юридических лиц есть закрывающие документы, а при переезде сайт переносят бесплатно."
-msgstr ""
-
-#: src/Admin/About/HostingsRegistry.php:67
-msgid "Ежедневное автоматическое копирование сайтов."
-msgstr ""
-
-#: src/Admin/About/HostingsRegistry.php:64
-msgid "Копии и поддержка"
-msgstr ""
-
-#: src/Admin/About/HostingsRegistry.php:68
-msgid "Копии хранятся в отдельном дата-центре."
-msgstr ""
-
-#: src/Admin/About/HostingsRegistry.php:59
-msgid "Неограниченное количество баз данных MySQL."
-msgstr ""
-
-#: src/Admin/About/HostingsRegistry.php:42
-msgid "О провайдере"
-msgstr ""
-
-#: src/Admin/About/HostingsRegistry.php:45
-msgid "ООО «Интернет-Про», работает с 2003 года."
-msgstr ""
-
-#: src/Admin/About/HostingsRegistry.php:77
-msgid "Перейти к тарифам"
-msgstr ""
-
-#: src/Admin/About/HostingsRegistry.php:36
-msgid "По цене выгоднее рынка, тарифы можно увеличивать на лету без переезда, есть встроенная защита от DDoS-атак, удобная панель управления и весь необходимый софт, который обновляется вовремя. Вместе это даёт спокойную и предсказуемую работу сайта."
-msgstr ""
-
-#: src/Admin/About/HostingsRegistry.php:71
-msgid "Поддержка работает круглосуточно."
-msgstr ""
-
-#: src/Admin/About/HostingsRegistry.php:49
-msgid "Сайт можно передать на другой аккаунт в два клика."
-msgstr ""
-
-#: src/Admin/About/HostingsRegistry.php:69
-msgid "Сайты изолированы друг от друга, антивирус включён."
-msgstr ""
-
-#: src/Admin/About/HostingsRegistry.php:75
-msgid "Сведения проверены по netangels.ru в декабре 2026. Актуальные тарифы и условия — на сайте провайдера."
-msgstr ""
-
-#: src/Admin/About/HostingsRegistry.php:46
-msgid "Собственные дата-центры уровня Tier III в Екатеринбурге."
-msgstr ""
-
-#: src/Admin/About/HostingsRegistry.php:70
-msgid "Специалисты помогают с настройкой и оптимизацией."
-msgstr ""
-
-#: src/Admin/About/HostingsRegistry.php:53
-msgid "Технологии"
-msgstr ""
-
-#: src/Admin/About/HostingsRegistry.php:29
-msgid "год основания"
-msgstr ""
-
-#: src/Admin/About/HostingsRegistry.php:30
-msgid "дата-центры, Екатеринбург"
-msgstr ""
-
-#: src/Admin/About/HostingsRegistry.php:32
-msgid "размещение данных"
-msgstr ""
-
-#: src/Admin/About/HostingsRegistry.php:31
-msgid "техподдержка"
-msgstr ""
-
 #: src/Admin.php:294
 msgid "Copied"
 msgstr "Скопировано"
@@ -5442,3 +5326,119 @@ msgstr "Скопировано"
 #: src/Admin.php:295
 msgid "Failed to copy"
 msgstr "Не удалось скопировать"
+
+#: src/Admin/About/HostingsRegistry.php:26
+msgid "Virtual hosting by the Russian provider NetAngels: Tier III data centers in Yekaterinburg, hourly billing, free website migration."
+msgstr "Виртуальный хостинг российского провайдера NetAngels: дата-центры уровня Tier III в Екатеринбурге, почасовая оплата, бесплатный перенос сайтов."
+
+#: src/Admin/About/HostingsRegistry.php:29
+msgid "founded"
+msgstr "год основания"
+
+#: src/Admin/About/HostingsRegistry.php:30
+msgid "data centers, Yekaterinburg"
+msgstr "дата-центры, Екатеринбург"
+
+#: src/Admin/About/HostingsRegistry.php:31
+msgid "technical support"
+msgstr "техподдержка"
+
+#: src/Admin/About/HostingsRegistry.php:32
+msgid "data location"
+msgstr "размещение данных"
+
+#: src/Admin/About/HostingsRegistry.php:36
+msgid "Priced below the market, plans can be upgraded on the fly without moving, built-in DDoS protection, a convenient control panel and all the necessary software updated on time. Together this gives a calm and predictable website operation."
+msgstr "По цене выгоднее рынка, тарифы можно увеличивать на лету без переезда, есть встроенная защита от DDoS-атак, удобная панель управления и весь необходимый софт, который обновляется вовремя. Вместе это даёт спокойную и предсказуемую работу сайта."
+
+#: src/Admin/About/HostingsRegistry.php:37
+msgid "Legal entities get closing documents, and a website is migrated free of charge."
+msgstr "Для юридических лиц есть закрывающие документы, а при переезде сайт переносят бесплатно."
+
+#: src/Admin/About/HostingsRegistry.php:42
+msgid "About the provider"
+msgstr "О провайдере"
+
+#: src/Admin/About/HostingsRegistry.php:45
+msgid "Internet-Pro LLC, operating since 2003."
+msgstr "ООО «Интернет-Про», работает с 2003 года."
+
+#: src/Admin/About/HostingsRegistry.php:46
+msgid "Own Tier III data centers in Yekaterinburg."
+msgstr "Собственные дата-центры уровня Tier III в Екатеринбурге."
+
+#: src/Admin/About/HostingsRegistry.php:47
+msgid "Customer data is hosted in Russia."
+msgstr "Данные клиентов размещаются в России."
+
+#: src/Admin/About/HostingsRegistry.php:48
+msgid "More than 35,000 customers trust their websites to it."
+msgstr "Более 35 000 клиентов доверяют размещение сайтов."
+
+#: src/Admin/About/HostingsRegistry.php:49
+msgid "A website can be moved to another account in two clicks."
+msgstr "Сайт можно передать на другой аккаунт в два клика."
+
+#: src/Admin/About/HostingsRegistry.php:53
+msgid "Technologies"
+msgstr "Технологии"
+
+#: src/Admin/About/HostingsRegistry.php:56
+msgid "PHP, MySQL, Nginx and Apache included by default."
+msgstr "PHP, MySQL, Nginx и Apache в стандартной поставке."
+
+#: src/Admin/About/HostingsRegistry.php:57
+msgid "Python, Node.js and Ruby for custom tasks."
+msgstr "Python, Node.js и Ruby для своих задач."
+
+#: src/Admin/About/HostingsRegistry.php:58
+msgid "One-click install of WordPress, Bitrix, Joomla and Drupal."
+msgstr "Автоустановка WordPress, Bitrix, Joomla и Drupal."
+
+#: src/Admin/About/HostingsRegistry.php:59
+msgid "Unlimited MySQL databases."
+msgstr "Неограниченное количество баз данных MySQL."
+
+#: src/Admin/About/HostingsRegistry.php:60
+msgid "Let’s Encrypt SSL with automatic renewal."
+msgstr "SSL Let’s Encrypt с автоматическим продлением."
+
+#: src/Admin/About/HostingsRegistry.php:64
+msgid "Backups and support"
+msgstr "Копии и поддержка"
+
+#: src/Admin/About/HostingsRegistry.php:67
+msgid "Daily automatic website backups."
+msgstr "Ежедневное автоматическое копирование сайтов."
+
+#: src/Admin/About/HostingsRegistry.php:68
+msgid "Backups are stored in a separate data center."
+msgstr "Копии хранятся в отдельном дата-центре."
+
+#: src/Admin/About/HostingsRegistry.php:69
+msgid "Websites are isolated from each other, antivirus enabled."
+msgstr "Сайты изолированы друг от друга, антивирус включён."
+
+#: src/Admin/About/HostingsRegistry.php:70
+msgid "Specialists help with setup and optimization."
+msgstr "Специалисты помогают с настройкой и оптимизацией."
+
+#: src/Admin/About/HostingsRegistry.php:71
+msgid "Support is available around the clock."
+msgstr "Поддержка работает круглосуточно."
+
+#: src/Admin/About/HostingsRegistry.php:75
+msgid "Data verified against netangels.ru in December 2026. Current plans and terms are on the provider’s website."
+msgstr "Сведения проверены по netangels.ru в декабре 2026. Актуальные тарифы и условия — на сайте провайдера."
+
+#: src/Admin/About/HostingsRegistry.php:77
+msgid "View plans"
+msgstr "Перейти к тарифам"
+
+#: src/Schemas/Productscleanercml/Core.php:364
+msgid "Unknown value for attribute \"%s\"."
+msgstr "Неизвестное значение атрибута \"СодержитТолькоИзменения\"."
+
+#: src/Schemas/Productscleanercml/Core.php:370
+msgid "Catalog attribute \"%s\" processed."
+msgstr "Обработан атрибут каталога \"СодержитТолькоИзменения\"."
