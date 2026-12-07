@@ -361,13 +361,13 @@ class Core extends SchemaAbstract
                 } elseif (in_array($attr_value, ['true', '1', 'yes', 'да'], true)) {
                     $only_changes = true;
                 } else {
-                    $this->log()->warning(__('Unknown value for attribute "СодержитТолькоИзменения".', 'wc1c-maincore'), ['value' => $attr_value]);
+                    $this->log()->warning(sprintf(__('Unknown value for attribute "%s".', 'wc1c-maincore'), 'СодержитТолькоИзменения'), ['value' => $attr_value]);
                 }
             }
 
 			$reader->catalog->setOnlyChanges($only_changes);
 
-            $this->log()->debug(__('Catalog attribute "СодержитТолькоИзменения" processed.', 'wc1c-maincore'), ['only_changes' => $only_changes, 'original_value' => $attr_value]);
+            $this->log()->debug(sprintf(__('Catalog attribute "%s" processed.', 'wc1c-maincore'), 'СодержитТолькоИзменения'), ['only_changes' => $only_changes, 'original_value' => $attr_value]);
 		}
 
 		if($reader->parentNodeName === 'Каталог' && $reader->xml_reader->nodeType === XMLReader::ELEMENT)
